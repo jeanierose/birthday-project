@@ -1,0 +1,300 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background: #8a8888;
+    font-family: 'Times New Roman', sans-serif;
+}
+
+.hero {
+
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(pink, #ffd7ef);
+    
+}
+.hero h1 {
+    font-size: 60px;
+    color: #ff1493;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p{
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+
+}
+
+.hero button {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 40px;
+    background: #ff1493;
+    color:white;
+    font-size: 18px;
+    cursor: pointer;
+
+}
+
+.hero button:hover {
+    background: #ff4fa3;
+    transition: 0.3s;
+}
+
+
+.surprise {
+    display:none;
+    margin-top: 40px;
+    text-align: center;
+
+    
+}
+
+.cake {
+        font-size: 120px;
+     animation: cakePop 0.8s ease;
+}
+
+.balloons{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+
+}
+
+.balloons span{
+
+    display:inline-block;
+
+    font-size:70px;
+
+    animation:flyUp 2s ease forwards;
+
+}
+@keyframes cakePop {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes flyUp{
+
+    from{
+        opacity:0;
+        transform:translateY(250px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.balloons span:nth-child(1){
+    animation-delay:0s;
+}
+
+.balloons span:nth-child(2){
+    animation-delay:.2s;
+}
+
+.balloons span:nth-child(3){
+    animation-delay:.4s;
+}
+
+.balloons span:nth-child(4){
+    animation-delay:.6s;
+}
+
+.hero h1{
+
+    font-size:60px;
+    color:#ff1493;
+
+    animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+    from{
+
+        text-shadow:
+        0 0 5px hotpink;
+
+    }
+
+    to{
+
+        text-shadow:
+        0 0 25px deeppink,
+        0 0 40px pink;
+
+    }
+
+}
+
+.confetti{
+
+    position:fixed;
+
+    width:100%;
+
+    top:-100px;
+
+    left:0;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    pointer-events:none;
+
+}
+
+.confetti span{
+
+    font-size:40px;
+
+    animation:fall 4s linear infinite;
+
+}
+
+@keyframes fall{
+
+    from{
+
+        transform:translateY(-100px);
+
+    }
+
+    to{
+
+        transform:translateY(110vh);
+
+    }
+
+}
+
+
+.hearts{
+
+    margin-top:30px;
+
+}
+
+.hearts span{
+
+    font-size:40px;
+
+    display:inline-block;
+
+    animation:heartFloat 2s ease-in-out infinite;
+
+}
+
+@keyframes heartFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+.surprise {
+    display:none;
+}
+
+#birthday-page{
+    display:none;
+}
+
+#gift-screen{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ff9ecf,#ffd8ea);
+
+}
+
+#gift-screen h1{
+
+    font-size:120px;
+
+    animation:bounce 2s infinite;
+
+}
+
+#gift-screen button{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff1493;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+}
+
+@keyframes bounce{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
